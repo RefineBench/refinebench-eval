@@ -459,7 +459,7 @@ Contributions are always welcome! 🎉  If you'd like to improve **RefineBench**
 
 ## 👏 Acknowledgements
 
-We would like to express our sincere gratitude to **Changjae Lee** (Department of Chemistry, KAIST) and [**Changyu Lee**](https://www.linkedin.com/in/chan-gyu-lee-85995413a/) (Department of Engineering, KAIST) for their invaluable assistance in dataset annotation. Our underlying codebase was developed with reference to the [**IneqMath**](https://github.com/lupantech/ineqmath/tree/main) project. For inference and model serving, we leveraged several open-source frameworks, including [**LiteLLM**](https://github.com/BerriAI/litellm), [**OpenRouter**](https://openrouter.ai/), [**vLLM**](https://github.com/vllm-project/vllm), and the [**Transformers**](https://github.com/huggingface/transformers) library. Huge thanks to all the contributors for these awesome repositories!! 🙌
+We would like to express our sincere gratitude to [**Changjae Lee**](https://scholar.google.com/citations?user=IK9sn4kAAAAJ&hl=ko&oi=ao) (Department of Chemistry, KAIST) and [**Changyu Lee**](https://www.linkedin.com/in/chan-gyu-lee-85995413a/) (Department of Engineering, KAIST) for their invaluable assistance in dataset annotation. Our underlying codebase was developed with reference to the [**IneqMath**](https://github.com/lupantech/ineqmath/tree/main) project. For inference and model serving, we leveraged several open-source frameworks, including [**LiteLLM**](https://github.com/BerriAI/litellm), [**OpenRouter**](https://openrouter.ai/), [**vLLM**](https://github.com/vllm-project/vllm), and the [**Transformers**](https://github.com/huggingface/transformers) library. Huge thanks to all the contributors for these awesome repositories!! 🙌
 
 
 <a id="license"></a>
